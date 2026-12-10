@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/dowhaus/lint/compare/v0.1.1...v0.1.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/tools to v0.54.0 ([#7](https://github.com/dowhaus/lint/issues/7)) ([a0d0a30](https://github.com/dowhaus/lint/commit/a0d0a308b04ca6ead5b01b0a875d8074a3bb792a))
+
 ## [0.1.1](https://github.com/dowhaus/lint/compare/v0.1.0...v0.1.1) (2026-12-09)
 
 
