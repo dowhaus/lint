@@ -14,7 +14,7 @@ func TestAnalyzers(t *testing.T) {
 		names = append(names, a.Name)
 	}
 	slices.Sort(names)
-	want := []string{"noinit", "nologpkg", "nosetmap"}
+	want := []string{"noblankerr", "noinit", "nologpkg", "nosetmap"}
 	if !slices.Equal(names, want) {
 		t.Fatalf("got analyzers %v, want %v", names, want)
 	}
