@@ -4,6 +4,7 @@ package lint
 import (
 	"golang.org/x/tools/go/analysis"
 
+	"github.com/dowhaus/lint/internal/rules/noblankerr"
 	"github.com/dowhaus/lint/internal/rules/noinit"
 	"github.com/dowhaus/lint/internal/rules/nologpkg"
 	"github.com/dowhaus/lint/internal/rules/nosetmap"
@@ -15,5 +16,6 @@ func Analyzers() []*analysis.Analyzer {
 		nosetmap.Analyzer,
 		noinit.Analyzer,
 		nologpkg.Analyzer,
+		noblankerr.Analyzer,
 	}
 }
