@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/dowhaus/lint/compare/v0.1.2...v0.2.0) (2026-12-11)
+
+
+### Features
+
+* **noblankerr:** disallow blank assignment of errors ([#9](https://github.com/dowhaus/lint/issues/9)) ([b0ab361](https://github.com/dowhaus/lint/commit/b0ab3619ad07fc5d191e580ea7186654b5023b9f))
+
 ## [0.1.2](https://github.com/dowhaus/lint/compare/v0.1.1...v0.1.2) (2026-12-10)
 
 
